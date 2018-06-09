@@ -1,6 +1,6 @@
-![](img/)
 ## Podłączenie układu
 ![Zdjecie 1](img/user_guide1.png)
+
 Poza podstawowym podłączeniem płytki Spartan, należy podłączyć monitor do złącza VGA i potencjometr do portu ADC.
 ### Podłączenie potencjometru
 ![Zdjecie 2](img/user_guide2.png)
@@ -16,14 +16,23 @@ Po poprawnym podłączeniu układu kompilujemy projekt („Generate Programming 
 
 ## Właściwa gra
 ![Zdjecie 5](img/user_guide5.png)
+
 Po poprawnym zaprogramowaniu układu na ekranie LCD powinna wyświetlić się jakaś liczba. Jest to aktualna wartość zwracana przez ADC i powinna się zmieniać, gdy kręcimy potencjometrem.
+
 ![Zdjecie 6](img/user_guide6.png)
+
 Po zaprogramowaniu również powinien włączyć się monitor i wyświetlić platformę gracza w kolorze fuksji. Powinna poruszać się lewo prawo, gdy kręcimy potencjometrem.
+
 ![Zdjecie 7](img/user_guide7.png)
+
 Po dwóch-trzech sekundach powinniśmy zobaczyć pierwsze spadające bomby. Bomby spadają cały czas z tą samą prędkością. Gra może trwać w nieskończoność – kończy się, gdy jedna z bomb uderzy w platformę gracza.
+
 ![Zdjecie 8](img/user_guide8.png)
+
 Ekran wtedy robi się czerwony i gra się wstrzymuje.
+
 ![Zdjecie 9](img/user_guide9.png)
+
 Aby wtedy ponownie uruchomić grę należy nacisnąć lewy przycisk. Restart gry jest możliwy również w trakcie gry, nie trzeba być w trybie „game over
 
 ## Więcej zdjęć z gameplay’u

@@ -1,6 +1,6 @@
 Użycie konkretnych zasobów układu reprezentuje tabelka poniżej.
 
-##### Device Utilization Summary
+### Device Utilization Summary
 | Logic Utilization | Used | Available | Utilization |
 | - | - | - | - |
 | Number of Slice Flip Flops | 464 | 9,312 | 4% |
